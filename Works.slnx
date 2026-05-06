@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Work-02/Work-02.csproj" />
+  <Project Path="Work01/Work01.csproj" />
+  <Project Path="Work03/Work03.csproj" />
+  <Project Path="Work4/Work4.csproj" />
+  <Project Path="Work5/Work5.csproj" />
+  <Project Path="Work6/Work6.csproj" />
+</Solution>
